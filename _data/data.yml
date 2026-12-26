@@ -1,0 +1,484 @@
+#
+# Be aware that even a small syntax error here can lead to failures in output.
+#
+
+sidebar:
+  position: right # position of the sidebar : left or right
+  about: False # set to False or comment line if you want to remove the "how to use?" in the sidebar
+  education: True # set to False if you want education in main section instead of in sidebar
+
+  # Profile information
+  name: Sean Cullen
+  tagline: Detection Engineering | Cloud Security | Incident Response
+  avatar: headshot.jpg #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
+
+  # Sidebar links
+  email: sean@secop.dev
+  # phone removed
+  timezone: America/Chicago # Enter your timezone, e.g., America/Havana, Africa/Casablanca, America/North_Dakota/Center
+  citizenship: U.S. Citizen
+  location: Arkansas, USA
+  availability: Open to select roles
+  website: https://career.secop.dev # Include the full website URL, including "http://" or "https://".
+  linkedin: secopdev
+  xing: #alandoe
+  github: secopdotdev
+  telegram: # add your nickname without '@' sign
+  gitlab:
+  bitbucket:
+  bluesky: #'@jekyllrb.bsky.social' # Specify your full Bluesky handle
+  twitter: #'@jekyllrb'
+  stack-overflow: # Number/Username, e.g. 123456/alandoe
+  codewars:
+  goodreads: # Number-Username, e.g. 123456-alandoe
+  mastodon: # Please include your full Mastodon link here.
+  hackerrank: # Please provide your HackerRank username.
+  leetcode: # Please provide your LeetCode username.
+  # resume download removed
+
+  #languages:
+    #title: #Language 
+    #info:
+    #- idiom: #English
+
+  interests:
+    title: Interests
+    info:
+    - item: Father/Son Dirt Bike Riding (And/or Fixing)
+      link:
+
+    - item: Home Lab/DIY/Home Improvement
+      link:
+
+    - item: Boating & BBQ'ing with Family
+      link:
+
+
+career-profile:
+  title: Career Profile
+  summary: |
+    Hands-on cybersecurity engineer with 5+ years architecting, operating, and continuously improving enterprise-scale detection and response programs across enterprise environments spanning 11,000+ endpoints and 25,000+ users. Deep technical expertise in SIEM/SOAR engineering, EDR/XDR, detection content development, threat hunting, and DFIR. Long-standing partner to the CISO and CIO on Zero Trust roadmaps, secure-by-design cloud architecture, and board-level risk reduction. Passionate about driving down MTTD and MTTR through automation, high-fidelity/low-volume telemetry, and ATT&CK-aligned analytics that prevent material cyber loss.
+
+highlights:
+  title: Career Highlights
+  list:
+  - "$5M+ reduction in annual incident impact through enterprise-wide incident response leadership"
+  - "90% reduction in aggregate enterprise risk exposure via secure-by-design cloud architecture"
+  - "60% improvement in MTTD/MTTR through SIEM/SOAR detection engineering and automation"
+  - "11,000 assets onboarded to EDR/MDR in under 100 days"
+  - "22,000+ automated incident resolutions engineered across 11,000 endpoints and 25,000 users"
+
+education:
+  title: Education
+  info:
+  - degree: B.B.A. Major in NSA-Certified Cyber Security Program
+    university: University of Texas at San Antonio
+    time: 2018 - 2021
+    details: |
+      B.B.A. with focus in:
+        - Business Management
+        - Operating System Hardening
+        - Malware Analysis
+        - Python scripting
+
+experiences:
+  title: Experiences
+  info:
+  - role: Cloud Security Specialist
+    time: September 2026 - Present
+    company: Global manufacturer
+    details: |
+        •   Optimize the SIEM.  <br />
+        •   Manage log retention.  <br />
+        •   Manage log aggregation.  <br />
+        •   Engineer detections.  <br />
+        •   Build security automation.  <br />
+        •   Engineering Detection-as-Code pipelines (IaC/GitOps) to version, test, and promote analytic rules, hunt queries, and watchlists across tenants.  <br />
+        •   Designing multi-tenant log ingestion (DCR normalization, per-tenant enrichment, ingestion-tier cost controls) standardizing onboarding and optimizing platform spend.
+
+  - role: SOC Analyst II
+    time: March 2026 - September 2026
+    company: Global manufacturer
+
+  - role: Acting Director of Security Operations
+    time: March 2025 - March 2026
+    company: Global manufacturer
+    details: |
+        Official title: SOC Analyst II. All security operations team members reported to this role. Directly replaced the previous director.  <br />
+        Engineered and scaled an enterprise SIEM/SOAR platform integrating 40+ log sources with normalization, enrichment, and Logic Apps automation, reducing MTTD/MTTR by 60%. Designed end-to-end security architecture for a multi-tenant cloud environment; served as incident response lead, validating controls through adversary emulation and driving operational readiness across all acquired business units.  <br />
+        •   Acted as lead architect/engineer for the enterprise security stack — SIEM, SOAR, EDR, and internal MSSP-style multi-tenant operations.  <br />
+        •   Architected a multi-tenant Microsoft Sentinel SIEM (delegated workspace model) with tenant isolation, cross-tenant detection federation, and RBAC governance — centralized operations across independently governed business units.  <br />
+        •   Built an internal MSSP-style operating model — standardized tenant onboarding, detection baselines, and SOAR playbooks delivered as repeatable, auditable units.  <br />
+        •   Directed rapid EDR/MDR deployment — integrating 60+ security technologies and rolling out CrowdStrike Falcon and Microsoft Defender for Endpoint across 11,000 assets in under 100 days, establishing a hardened endpoint baseline.  <br />
+        •   Architected secure-by-design controls (least-privilege IAM, compliance-aligned guardrails, resilient telemetry, AI/ML detection pipelines), reducing aggregate enterprise risk exposure by 90%.  <br />
+        •   Directed end-to-end incident response across identity, network, endpoint, and business teams, reducing potential incident impact by $5M+ annually.  <br />
+        •   Unified SOC operations across multiple business units by standardizing SIEM/SOAR platforms, detection content, and IR playbooks, delivering centralized visibility and consistent enterprise-wide threat coverage.  <br />
+        •   Partnered directly with the CISO and CIO on cybersecurity strategy, board-level reporting, and Zero Trust roadmap execution across all business units.  <br />
+        •   Designed incident response tabletop exercise (TTX), streamlining hiring process and capability validation for Security Analysts.
+
+  - role: SOC Analyst II
+    time: 2023 - 2025
+    company: Global manufacturer
+    details: |
+        Promoted from analyst into a full-time engineering role as the organization's first dedicated cybersecurity engineer. Managed SIEM and SOAR platforms, developing behavioral threat analytics, designing automated response workflows, and building threat-hunting dashboards. Partnered directly with the CISO to stand up the security organization from the ground up.  <br />
+        •   Optimized detection and response by re-engineering SIEM pipelines and tuning analytic logic — cutting SIEM ingestion costs, improving MTTR by 250%, and sharply cutting false-positive volume.  <br />
+        •   Cut SOC operating costs by 20% through conditional firewall log ingestion, using Azure DCRs to drop records of packets the enterprise firewall had already dropped.  <br />
+        •   Built and maintained a MITRE ATT&CK-mapped detection content library — analytic rules, hunt queries, and watchlists — expanding technique coverage and accelerating proactive threat hunting.  <br />
+        •   Authored a 92-page situational Incident Response Plan and accompanying automated playbooks, aligning orchestration with human decision points, regulatory obligations, and enterprise risk objectives.  <br />
+        •   Strengthened identity security with JIT access via Azure PIM, risk-based Conditional Access through Entra ID Protection, and removal of local admin rights, reducing identity attack surface by 45%.  <br />
+        •   Systemic threat modeling & attack-surface assessments across Active Directory, EASM inventories, internet-facing applications, and executive impersonation vectors, reducing exploitable risk by 60%.  <br />
+        •   Mentored junior analysts and engineers, established SOC standard operating procedures, and represented security in change-advisory boards, vendor evaluations, and architecture reviews alongside CIO leadership.
+
+  - role: SOC Analyst I
+    time: 2021 - 2023
+    company: Global manufacturer
+    details: |
+        Served as frontline, advanced SOC analyst, specializing in deep forensic investigations, threat hunting, and high-fidelity incident response across cloud, identity, and endpoint domains. Played a key role in maturing detection capabilities by reducing false positives, operationalizing threat intelligence, and establishing repeatable investigative standards. <br />
+        •   Engineered and scaled SOAR automation across 11,000 endpoints and 25,000 identities using KQL and conditional Azure Logic Apps workflows, driving 22,000+ automated incident resolutions and 12,000+ response actions.  <br />
+        •   Performed advanced forensic analysis across endpoint (EDR), identity (Azure AD/Entra ID), and cloud telemetry to reconstruct attack timelines, identify root cause, and scope enterprise-wide impact.  <br />
+        •   Executed hypothesis-driven threat hunting aligned to adversary TTPs (MITRE ATT&CK), uncovering previously undetected persistence mechanisms and lateral movement activity.  <br />
+        •   Led hands-on incident response for high-severity events (phishing, credential compromise, malware, privilege escalation), coordinating containment, eradication, and recovery actions.  <br />
+        •   Developed and standardized SOC SOPs and designed comprehensive investigative dashboards (Sentinel Workbooks).  <br />
+        •   Integrated and operationalized external threat intelligence feeds into SIEM workflows, enriching detections and enabling proactive identification of emerging threats.  <br />
+        •   Tuned SIEM detection logic and correlation rules to significantly reduce false positives while increasing detection fidelity and signal-to-noise ratio.  <br />
+        •   Collaborated with engineering teams to translate investigative findings into durable detection improvements and automated response enhancements.
+
+  - role: Integration Technician
+    time: 2015 - 2016
+    company: IT services firm
+    details: |
+      Leveraged mechanical engineering background, technical writing, and Six Sigma methodology to optimize IT workflows while integrating hardware with existing infrastructure across 6+ Fortune 500 organizations. Provided on-site integration and process consulting, ensuring high customer satisfaction while delivering reliable system implementations in enterprise environments.  <br />
+      •    Seamless integration of commercial compute resources into enterprise technology infrastructure.  <br />
+      •    On-site engineering and customer management.
+
+certifications:
+  title: Certification Training &amp; Continuous Learning
+  intro: Exam-prep coursework and continuous professional development across security operations, cloud, and offensive disciplines.
+  list:
+  - name: CISSP
+    start:
+    end:
+    organization: ISC2
+    credentialid:
+    credentialurl:
+    credentialname:
+    details: |
+
+  - name: CCSP
+    start:
+    end:
+    organization: ISC2
+    credentialid:
+    credentialurl:
+    credentialname:
+    details: |
+
+  - name: CISM
+    start:
+    end:
+    organization: ISACA
+    credentialid:
+    credentialurl:
+    credentialname:
+    details: |
+
+  - name: Certified Ethical Hacker (CEH)
+    start:
+    end:
+    organization: EC-Council
+    credentialid:
+    credentialurl:
+    credentialname:
+    details: |
+
+  - name: Computer Hacking Forensic Investigator (CHFI)
+    start:
+    end:
+    organization: EC-Council
+    credentialid:
+    credentialurl:
+    credentialname:
+    details: |
+
+  - name: Security Essentials Certification (GSEC)
+    start:
+    end:
+    organization: GIAC
+    credentialid:
+    credentialurl:
+    credentialname:
+    details: |
+
+  - name: AZ-500 Azure Security Engineer
+    start:
+    end:
+    organization: Microsoft
+    credentialid:
+    credentialurl:
+    credentialname:
+    details: |
+
+  - name: SC-100 Cybersecurity Architect
+    start:
+    end:
+    organization: Microsoft
+    credentialid:
+    credentialurl:
+    credentialname:
+    details: |
+
+  - name: SC-200 Security Operations Analyst
+    start:
+    end:
+    organization: Microsoft
+    credentialid:
+    credentialurl:
+    credentialname:
+    details: |
+
+  - name: PenTest+ (V11 & V12)
+    start:
+    end:
+    organization: CompTIA
+    credentialid:
+    credentialurl:
+    credentialname:
+    details: |
+
+  - name: Cybersecurity Analyst (CySA+)
+    start:
+    end:
+    organization: CompTIA
+    credentialid:
+    credentialurl:
+    credentialname:
+    details: |
+
+  - name: "ITIL 4 Leader: Digital & IT Strategy"
+    start:
+    end:
+    organization: Axelos
+    credentialid:
+    credentialurl:
+    credentialname:
+    details: |
+
+  - name: Incident Response for Management
+    start:
+    end:
+    organization: Mandiant
+    credentialid:
+    credentialurl:
+    credentialname:
+    details: |
+
+  - name: Creative Red Teaming
+    start:
+    end:
+    organization: Mandiant
+    credentialid:
+    credentialurl:
+    credentialname:
+    details: |
+
+  - name: Python - APIs & API Design with Python
+    start:
+    end:
+    organization:
+    credentialid:
+    credentialurl:
+    credentialname:
+    details: |
+
+projects:
+  title: Projects
+  intro: >
+  assignments:
+  - title: Endpoint Detection & Response
+    link:
+    tagline: "Led enterprise initiative to standardize endpoint security across a multi-tenant environment through policy development & deployment of EDR tools. Unified security baselines, telemetry collection, and policy governance:<br />
+    -  Microsoft Defender, CrowdStrike & DLP agent configuration for 11,000 endpoints:<br />
+    -  Consistent detection, prevention, and response capabilities. <br />
+    -  Enhance threat visibility and strengthen endpoint protection."
+
+  - title: Microsoft Sentinel
+    link:
+    tagline: "Designed and implemented a multi-tenant cloud security architecture using Microsoft Sentinel, enabling:<br />
+    - Centralized security monitoring and detection across distributed cloud and on-premises environments.<br />
+    - Designed and curated scalable log ingestion, cross-tenant data integration, and detection engineering workflows to support unified threat visibility.<br />
+    - Built automated response to ensure consistent security governance application across the enterprise."
+
+  - title: MDR Architecture
+    link:
+    tagline: "Served as SOC lead & lead engineer throughout Managed Detection and Response (MDR) provider integration, onboarding 70+ hybrid cloud and on-premises telemetry sources in under 100 days. Architected redundant Unix-based log collection and secure data forwarding across diverse infrastructure, directly responsible for:<br>
+        - Threat Detection in Depth — 2,000 unique MITRE ATT&CK TTP-based alerting.<br />
+        - MTTR Reduction — 50%<br />
+        - Enterprise Visibility — Single-pane-of-glass for query & remediation capabilities spanning 12+ SaaS solutions.<br />
+        - Automated response implementation — across endpoints, identities, and cloud environments."
+
+skills:
+  title: Technical Skills
+
+  categories:
+  - name: "Detection &amp; Response"
+    items:
+    - Detection Engineering
+    - Threat Hunting
+    - MITRE ATT&CK
+    - Incident Response (IR/DFIR)
+    - Purple Teaming
+    - Behavioral Threat Analytics
+    - Breach &amp; Attack Simulation (BAS)
+    - Alert Triage
+    - Playbook Development
+
+  - name: "SIEM / SOAR"
+    items:
+    - Microsoft Sentinel
+    - CrowdStrike NGSIEM
+    - Azure Logic Apps
+    - KQL (Kusto Query Language)
+    - Analytic Rule Tuning
+    - Log Source Onboarding
+    - Detection-as-Code
+
+  - name: "EDR / XDR / MDR"
+    items:
+    - CrowdStrike Falcon
+    - Microsoft Defender for Endpoint
+    - Microsoft Defender XDR
+    - Microsoft Defender for Cloud
+    - Endpoint Hardening
+
+  - name: "Cloud &amp; Identity"
+    items:
+    - Microsoft Azure
+    - Entra ID (Azure AD)
+    - Intune
+    - Purview
+    - IAM / PAM / PIM
+    - Just-in-Time (JIT) Access
+    - Conditional Access
+    - MFA / SSO
+    - Zero Trust Architecture
+
+  - name: "Vulnerability &amp; Attack Surface"
+    items:
+    - Qualys
+    - Defender for Vulnerability Management
+    - External Attack Surface Management (EASM)
+    - Cloud Security Posture Management (CSPM)
+    - Threat Modeling
+    - Risk Assessment
+
+  - name: "Programming &amp; Automation"
+    items:
+    - Python
+    - KQL
+    - PowerShell
+    - Bash
+    - REST APIs
+    - JSON / YAML
+    - Git
+    - CI/CD Pipelines
+    - DAST
+
+  - name: "Offensive &amp; Forensics Tooling"
+    items:
+    - Burp Suite
+    - Nmap
+    - Wireshark
+    - Kali Linux
+    - Active Directory
+    - Group Policy
+
+  - name: "Frameworks &amp; Compliance"
+    items:
+    - NIST CSF
+    - NIST 800-53
+    - ISO 27001
+    - SOC 2
+    - PCI-DSS
+    - HIPAA
+    - GDPR
+
+recommendations:
+  title: Recommendations
+
+  list:
+    - person: Jason Woo
+      role: Lead IT Architect, Azure & Active Directory
+      recommendation: |
+        I've had the pleasure of working with Sean, and he consistently stands out as a highly capable and dependable
+        cybersecurity professional. As a SME on the SOC team, he brings a strong blend of technical expertise and operational
+        awareness that makes an immediate impact during incident response. His ability to quickly assess situations and respond
+        decisively has been critical in maintaining the effectiveness of our security operations.
+
+        Sean is also an excellent developer, leveraging his coding skills to streamline Microsoft Sentinel processes and improve
+        Microsoft Defender detection and response workflows. Whether it's automating tasks or enhancing existing capabilities,
+        he approaches challenges with both creativity and precision.
+
+        What truly sets Sean apart is his initiative and leadership. During a period when his team faced extended absences,
+        he stepped up without hesitation — taking ownership, ensuring continuity, and keeping operations running smoothly.
+        His reliability during that time spoke volumes about his professionalism and commitment.
+
+        He is also a fast learner who continuously expands his skill set to meet evolving needs. For example, he quickly ramped
+        up on Kusto Query Language (KQL) and applied it effectively to deliver immediate value in his role managing the
+        Microsoft Sentinel service.
+
+        Sean is a strong team player, technically sharp, and someone you can count on when it matters most. Any organization
+        would benefit from having him on their team.
+
+    - person: Vojt Barys, PgMP, PMP
+      role: Cyber Security Program Manager
+      recommendation: |
+        I have the pleasure of working with Sean across several cybersecurity programs I manage, and he consistently demonstrates
+        exceptional technical expertise and leadership. Sean designs and delivers secure, scalable architectures, leads incident
+        response efforts, and drives impactful initiatives such as MDR integration and security orchestration across complex
+        environments. Sean operates not only as a trusted SME but also as a business owner, making strategic decisions that
+        balance risk, cost, and delivery while improving the organization's overall security posture. He is highly collaborative,
+        proactive, and simply excellent to work with — I strongly recommend him for any cybersecurity role.
+
+    - person: Cristina Partipilo, CFE
+      role: Control & Audit Resolution Analyst - Functioning as IT Compliance Manager, Global manufacturer
+      recommendation: |
+        I've had the opportunity to work closely with Sean and have come to rely on him as a true subject matter expert.
+        He's someone I consistently go to when I need clarity or support in the world of SOC and he always brings a thoughtful,
+        well-informed perspective. He's responsive, detail-oriented and takes strong ownership of his work, especially in
+        time-sensitive situations.
+
+        What stood out most to me was how naturally he stepped into a leadership role when the team needed it. He took on the
+        added responsibility without hesitation and helped maintain stability for the team. He approached it with confidence and
+        professionalism, which made a meaningful impact.
+
+        Beyond his technical expertise, he's a dependable and steady teammate who shows up and gets things done the right way.
+        I genuinely value working with him and would highly recommend him as a strong contributor and trusted resource on any team.
+
+    - person: Brandon Ballesteros
+      role: Security Analyst, Global manufacturer
+      recommendation: |
+        I had the privilege of working alongside Sean at Global manufacturer, where he made a lasting impact on both my growth and our
+        team's cybersecurity capabilities.
+
+        From day one, Sean was an exceptional mentor. Even while managing a demanding workload, he consistently made time to
+        guide me, answer questions, and build my confidence. His ability to balance deep technical expertise with a genuine
+        investment in others speaks volumes about both his skill and character.
+
+        Sean is one of the most capable security professionals I've worked with. He combines deep expertise with a broad skill
+        set, equally comfortable exploring red team concepts as he is building and optimizing SOC infrastructure. He played a
+        key role in developing our SIEM environment and improving efficiency through automation, alert tuning, and executive
+        reporting.
+
+        He also stood out for his collaboration across teams and his performance during incidents, where leadership relied on
+        his clear thinking, sound judgment, and strong execution.
+
+        During a challenging period following a merger, when our team was significantly reduced, Sean stepped in as interim
+        manager. While continuing his technical responsibilities, he led the team through the transition seamlessly, onboarding
+        new tools, retiring legacy systems, consolidating processes, and aligning the team with new expectations. Just as
+        importantly, he continued developing junior team members through hands-on training and assigning meaningful work,
+        consistently elevating those around him.
+
+        Sean operates well beyond his title. He is highly skilled, deeply respected, and someone I recommend without hesitation.
+
+footer: >
+  Designed with <i class="fa-solid fa-bug-slash"></i> by <a href="https://sean.secop.dev" target="_blank" rel="nofollow">Sean Cullen</a>

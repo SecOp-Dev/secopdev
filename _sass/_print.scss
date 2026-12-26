@@ -1,0 +1,82 @@
+@media print {
+  @page { size: A4; }
+
+  /* Force light/clean tokens regardless of screen theme */
+  :root,
+  [data-theme="dark"],
+  [data-theme="light"] {
+    --bg:          #ffffff;
+    --panel:       #ffffff;
+    --panel-alt:   #f6f8fa;
+    --border:      #cccccc;
+    --text:        #000000;
+    --text-strong: #000000;
+    --text-muted:  #444444;
+    --accent:      #1a7f37;
+    --accent-dim:  transparent;
+    --shadow:      none;
+  }
+
+  body {
+    font-size: 9pt;
+    background-color: #ffffff;
+    padding: 0;
+  }
+
+  .wrapper {
+    display: block;
+    max-width: 100%;
+    box-shadow: none;
+    border: none;
+    border-radius: 0;
+  }
+
+  .action-buttons,
+  .print-button,
+  .pdf-button,
+  .d-print-none {
+    display: none !important;
+  }
+
+  .sidebar-wrapper {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .main-wrapper .time {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .item {
+    box-shadow: none !important;
+    break-inside: avoid;
+    border-left-color: #1a7f37 !important;
+  }
+
+  .skill-category,
+  .container-block {
+    break-inside: avoid;
+  }
+
+  .highlights-list {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .highlights-list li {
+    break-inside: avoid;
+  }
+
+  .fa-inverse,
+  .fa-inverse::after,
+  .fa-inverse::before {
+    color: #ffffff !important;
+  }
+
+  a {
+    color: #000000;
+    text-decoration: none;
+  }
+
+  footer { display: none; }
+}

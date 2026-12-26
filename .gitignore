@@ -1,0 +1,11 @@
+# Cache
+_site/
+.sass-cache/
+.jekyll-metadata
+.jekyll-cache
+vendor/
+.bundle/
+.claude/
+Old*
+Sean*
+CLAUDE*

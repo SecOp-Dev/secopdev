@@ -1,0 +1,77 @@
+/* ======= Responsive ======= */
+
+/* Mobile (< 768px) */
+@media (max-width: 767px) {
+  body { padding: 0; }
+
+  .wrapper {
+    display: block;
+    border-radius: 0;
+    border-left: none;
+    border-right: none;
+  }
+
+  .sidebar-wrapper { width: 100%; border-right: none; border-bottom: 1px solid var(--border); }
+
+  .main-wrapper { padding: 28px 20px; }
+
+  .main-wrapper .time {
+    position: static;
+    display: block;
+    margin-top: 4px;
+  }
+
+  .main-wrapper .upper-row { margin-bottom: 0; }
+
+  .highlights-list {
+    grid-template-columns: 1fr !important;
+  }
+
+  .avatar { width: 96px; }
+
+  .action-buttons {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    gap: 4px;
+  }
+
+  .action-btn {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+}
+
+/* Tablet (768px – 991px) */
+@media (min-width: 768px) and (max-width: 991px) {
+  .wrapper {
+    grid-template-columns: repeat(10, 1fr);
+  }
+
+  .sidebar-wrapper {
+    grid-column: span 4;
+    .container-block { padding: 20px 22px; }
+  }
+
+  .main-wrapper {
+    grid-column: span 6;
+    padding: 40px 36px;
+  }
+}
+
+/* Medium devices (992px and up) */
+@media (min-width: 992px) {}
+
+/* Large devices (1200px and up) */
+@media (min-width: 1200px) {
+  .wrapper {
+    max-width: min(1500px, 92vw);
+  }
+}
+
+/* Extra-large / wide desktop (1600px and up) */
+@media (min-width: 1600px) {
+  .wrapper {
+    max-width: min(1700px, 88vw);
+  }
+}

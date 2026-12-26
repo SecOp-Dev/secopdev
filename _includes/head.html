@@ -1,0 +1,104 @@
+<head>
+  <meta charset="utf-8">
+  <script>(function(){var t=localStorage.getItem('theme')||'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>{{ site.title }}</title>
+
+  <!-- SEO Meta -->
+  <meta name="description" content="{{ site.description | escape }}">
+  <meta name="author" content="{{ site.data.data.sidebar.name }}">
+  <meta name="keywords" content="Cloud Security, Security Operations, Detection Engineering, SIEM, SOAR, Threat Hunting, DFIR, Incident Response, Microsoft Sentinel, Azure Security, Zero Trust, CrowdStrike, MITRE ATT&amp;CK">
+  <meta name="robots" content="index, follow">
+  {% if site.google_site_verification %}
+  <meta name="google-site-verification" content="{{ site.google_site_verification }}">
+  {% endif %}
+  {% if site.chrome_mobile_color %}
+  <meta name="theme-color" content="{{ site.chrome_mobile_color }}">
+  {% endif %}
+  <link rel="canonical" href="{{ site.url }}/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="{{ site.title | escape }}">
+  <meta property="og:description" content="{{ site.description | escape }}">
+  <meta property="og:url" content="{{ site.url }}/">
+  <meta property="og:site_name" content="{{ site.title | escape }}">
+  <meta property="og:image" content="{{ site.url }}/assets/images/{{ site.data.data.sidebar.avatar }}">
+  <meta property="profile:first_name" content="Sean">
+  <meta property="profile:last_name" content="Cullen">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{{ site.title | escape }}">
+  <meta name="twitter:description" content="{{ site.description | escape }}">
+  <meta name="twitter:image" content="{{ site.url }}/assets/images/{{ site.data.data.sidebar.avatar }}">
+
+  <!-- Structured Data (schema.org Person) -->
+  {% assign sb = site.data.data.sidebar %}
+  {% assign skill_items = "" %}
+  {% for cat in site.data.data.skills.categories %}{% for item in cat.items %}{% assign clean = item | replace: '&amp;', '&' %}{% assign skill_items = skill_items | append: clean | append: '~~' %}{% endfor %}{% endfor %}
+  {% assign skill_array = skill_items | split: '~~' %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": {{ sb.name | jsonify }},
+    "jobTitle": "Cloud Security Specialist",
+    "description": {{ site.description | jsonify }},
+    "url": "{{ site.url }}/",
+    "image": "{{ site.url }}/assets/images/{{ sb.avatar }}",
+    "email": "mailto:{{ sb.email }}",
+    "telephone": {{ sb.phone | jsonify }},
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "Arkansas",
+      "addressCountry": "US"
+    },
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Global manufacturer"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Texas at San Antonio"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/{{ sb.linkedin }}",
+      "https://github.com/{{ sb.github }}"
+    ],
+    "knowsAbout": {{ skill_array | jsonify }},
+    "hasCredential": [{% for c in site.data.data.certifications.list %}
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "course",
+        "name": {{ c.name | jsonify }},
+        "recognizedBy": { "@type": "Organization", "name": {{ c.organization | jsonify }} }
+      }{% unless forloop.last %},{% endunless %}{% endfor %}
+    ]
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="favicon.ico">
+
+  <!-- Global CSS -->
+  <link rel="stylesheet" href="{{ site.baseurl }}/assets/plugins/bootstrap/css/bootstrap.css">
+
+  <!-- Plugins CSS -->
+  <link rel="stylesheet" href="{{ site.baseurl }}/assets/plugins/font-awesome/css/all.css">
+
+  <!-- Theme CSS -->
+  <link id="theme-style" rel="stylesheet" href="{{ site.baseurl }}/assets/css/main.css">
+  <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+  <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+</head>
